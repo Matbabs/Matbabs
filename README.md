@@ -32,9 +32,9 @@ Currently Solutions Expert at **Orange Business**.
 
 | Project | |
 |---|---|
-| [**Gooroo**](https://github.com/Matbabs/Gooroo) | A web frontend framework in Go, compiled to WebAssembly. |
-| [**Docktor**](https://github.com/Matbabs/Docktor) | A web app that deploys an easy-to-use kit of analysis and scanning tools. |
-| [**gofast**](https://github.com/Matbabs/gofast) | A multithread programming tool in Go. |
+| [**aoc-gpt**](https://github.com/max-sixty/aoc-gpt) | GPT solving Advent of Code puzzles automatically, end to end. 430+ ⭐, second contributor. |
+| [**Gooroo**](https://github.com/Matbabs/Gooroo) | React-style frontend framework in pure Go, compiled to WebAssembly: components, hooks, two-way binding. [Live demo](https://matbabs.github.io/Gooroo/). |
+| [**BrickBreaker-IA**](https://github.com/Matbabs/BrickBreaker-IA) | A neural network learns Atari Breakout from 3 RAM bytes: behaviour cloning, then a genetic algorithm evolves its weights. |
 
 &nbsp;
 
