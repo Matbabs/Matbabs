@@ -1,12 +1,12 @@
 <a href="https://matisse-babonneau.fr/en/">
-  <img src="https://matisse-babonneau.fr/assets/og.jpg" alt="Matisse Babonneau, software engineer turned Solutions Expert in Web, Cloud and AI" width="100%" />
+  <img src="https://matisse-babonneau.fr/assets/og.jpg" alt="Matisse Babonneau, software engineer turned AI and Cloud Solutions Expert" width="100%" />
 </a>
 
 ### Matisse Babonneau
-**Software engineer turned Solutions Expert · Web · Cloud · AI** — Rennes, France
+**Software engineer turned AI & Cloud Solutions Expert**
 
 I design complete solutions, from the business need to the solution in production.<br>
-Currently Solutions Expert at **Orange Business**.
+Currently AI & Cloud Solutions Expert at **Orange Business**.
 
 > A need goes in, a solution comes out.
 
@@ -41,9 +41,9 @@ Currently Solutions Expert at **Orange Business**.
 #### Path
 
 ```
-2026 →         Solutions Expert, Web / Cloud / AI          Orange Business
-2022 – 2026    Full Stack / DevOps / Cloud / AI Developer  Orange Business
-2022           Full Stack / DevOps / Cloud, internship     Orange Business
+2026 →         AI & Cloud Solutions Expert                 Orange Business
+2022 – 2026    Full Stack, DevOps, Cloud & AI Developer    Orange Business
+2022           Full Stack, DevOps & Cloud internship       Orange Business
 2021           Full Stack Developer, internship            French Ministry of the Armed Forces
 2020           Full Stack Developer, internship            Thales
 2019           Full Stack Developer, internship            Wezen
