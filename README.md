@@ -1,5 +1,5 @@
 <a href="https://matisse-babonneau.fr/en/">
-  <img src="https://matisse-babonneau.fr/assets/og.jpg" alt="Matisse Babonneau, software engineer turned AI and Cloud Solutions Expert" width="100%" />
+  <img src="https://matisse-babonneau.fr/brand/linkedin-banner.png" alt="Matisse Babonneau, software engineer turned AI and Cloud Solutions Expert" width="100%" />
 </a>
 
 ### Matisse Babonneau
